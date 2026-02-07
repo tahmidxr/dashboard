@@ -1,0 +1,25 @@
+
+{
+  "name": "GlassFocus Premium",
+  "short_name": "GlassFocus",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B0F19",
+  "theme_color": "#0B0F19",
+  "description": "A premium, frosted glassmorphism habit tracker and dashboard.",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://api.iconify.design/lucide:layout-dashboard.svg?color=%2310b981",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://api.iconify.design/lucide:layout-dashboard.svg?color=%2310b981",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
